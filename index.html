@@ -1,14 +1,64 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-  <meta http-equiv="Content-Style-Type" content="text/css">
-  <title></title>
-  <meta name="Generator" content="Cocoa HTML Writer">
-  <meta name="CocoaVersion" content="2685.7">
-  <style type="text/css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haflaty privacy policy</title>
+  <style>
+    body { margin: 0; background: #fff8ee; color: #2a2118; font: 18px/1.5 Georgia, serif; }
+    main { max-width: 40rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    h1 { font-size: 2rem; line-height: 1.2; margin-bottom: 0.25rem; }
+    h2 { font-size: 1.25rem; margin-top: 2rem; }
+    p, li { margin: 0.6rem 0; }
+    .meta { color: #6b5c4a; }
+    a { color: #8a4b12; }
+    nav { margin-top: 2.5rem; }
   </style>
 </head>
 <body>
+<main>
+  <h1>Haflaty privacy policy</h1>
+  <p class="meta">Effective 1 December 2026. The app name on the phone is حافلتي.</p>
+  <p>Haflaty is published by Aqyrix. This policy explains what the Haflaty app for iPhone and Android does with information. The same policy covers both. The app id on both stores is <code>com.schoolbus.haflaty</code>. Parents and drivers use it to follow a school bus: who is on board, where the bus is during a trip, and when it is close to a stop.</p>
+
+  <h2>The account</h2>
+  <p>The school creates the account. You sign in with a school code, a username, and a password. Haflaty sends those to the school’s Haflaty service to check them, then keeps a sign-in token on the phone so you stay signed in. The password is not stored on the phone as readable text. You can sign out from Settings. Signing out removes that school’s session from the phone. It does not delete the school’s records.</p>
+  <p>A parent account can see that family’s students. A driver account can run the bus they are assigned. A student account, when the school gives one, can see that student’s own bus. School administration is done on the school’s website, not in this app.</p>
+
+  <h2>What the school’s service stores</h2>
+  <p>The school’s service holds the records the trip needs: the school, the users, the students’ names and grades, the household, the pickup place, the route and stops, absences a parent reports, who boarded or left the bus, and the notifications already sent. Those records belong to the school’s transport service. They are not used for advertising.</p>
+
+  <h2>Location</h2>
+  <p>While a driver has a trip running, the app reads the phone’s location and sends it to the school’s service so parents can see where the bus is. On iPhone, location can keep updating while the screen is off, for that running trip. Location updates are not accepted when the bus has no trip in progress. The service keeps the latest position for the live map and a sampled history of points for that trip.</p>
+  <p>A parent can set the family’s pickup place, and can ask the school to change it later. The school approves or declines that request. The place is a latitude and longitude plus the request, not a continuous track of the parent’s phone.</p>
+  <p>The map uses OpenStreetMap tiles. Opening the map sends the map area and the phone’s network address to the tile server so the map can be drawn. The tile request does not include the Haflaty username.</p>
+
+  <h2>Notifications</h2>
+  <p>If you allow notifications, Haflaty uses Firebase Cloud Messaging to deliver them. Firebase creates a device token. The school’s service stores that token with the account so it can send a notice such as the bus being near, the bus arriving, a boarding update, or a decision on a pickup-place request. You can turn notifications off in the phone settings. A token Google reports as no longer valid is deleted.</p>
+
+  <h2 id="delete">Delete your account and data</h2>
+  <ol>
+    <li>In Haflaty, open Settings and sign out. This removes the sign-in session for that school from the phone.</li>
+    <li>Ask the school to remove the user, or to remove a student, from the school’s records. The school controls those records.</li>
+    <li>Delete the Haflaty app. This removes the session and the notification token kept only on that phone.</li>
+  </ol>
+  <p>If you cannot open the app, email <a href="mailto:developer@aqyrix.com">developer@aqyrix.com</a> with the subject “Haflaty account deletion”, and include the school code and the username. Aqyrix will remove that sign-in and its device tokens. Student and trip records the school still needs are removed when the school deletes them.</p>
+
+  <h2>Children</h2>
+  <p>Haflaty is a school transport app. A school enters a student’s name, grade, and stop so a parent or driver can follow that student’s bus. The app does not show ads and does not build an advertising profile of a child. Aqyrix does not knowingly collect personal information from a child except the student record the school provides for the trip.</p>
+
+  <h2>What Haflaty does not do</h2>
+  <p>Haflaty does not sell your information. The app does not show ads and does not include an advertising or analytics tracker. It does not read your contacts, photos, or microphone.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, the new version will be posted on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be sent to <a href="mailto:developer@aqyrix.com">developer@aqyrix.com</a>.</p>
+
+  <nav>
+    <p><a href="support/">Support</a> · <a href="issues/">Report an issue</a> · <a href="marketing/">About Haflaty</a></p>
+  </nav>
+</main>
 </body>
 </html>
